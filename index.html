@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>记录 Tab · 快捷记录交互方案</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      min-height: 100vh;
+      background: #f2f2f5;
+      font-family: "PingFang SC", -apple-system, sans-serif;
+      color: rgba(0, 0, 0, 0.8);
+    }
+
+    .page {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 48px 20px 40px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .header h1 {
+      font-size: 28px;
+      font-weight: 500;
+      line-height: 1.19;
+      letter-spacing: -0.01em;
+      margin-bottom: 8px;
+    }
+
+    .header p {
+      font-size: 14px;
+      line-height: 1.29;
+      color: rgba(0, 0, 0, 0.6);
+    }
+
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px;
+      background: #ffffff;
+      border-radius: 12px;
+      border: 0.5px solid rgba(0, 0, 0, 0.06);
+      text-decoration: none;
+      color: inherit;
+      transition: transform 160ms ease, box-shadow 160ms ease;
+    }
+
+    .card:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 16px rgba(255, 77, 136, 0.12);
+    }
+
+    .card:active {
+      transform: scale(0.99);
+    }
+
+    .badge {
+      flex-shrink: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: #ffe0ec;
+      color: #ff4d88;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .card-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .card-title {
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.47;
+      margin-bottom: 4px;
+    }
+
+    .card-desc {
+      font-size: 12px;
+      line-height: 1.29;
+      color: rgba(0, 0, 0, 0.6);
+    }
+
+    .arrow {
+      flex-shrink: 0;
+      color: rgba(0, 0, 0, 0.3);
+    }
+
+    .footer {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 11px;
+      color: rgba(0, 0, 0, 0.45);
+      line-height: 1.29;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <h1>记录 Tab 交互方案</h1>
+      <p>选择一种快捷记录交互，进入可交互原型预览</p>
+    </header>
+
+    <nav class="list">
+      <a class="card" href="record-tab-A-quick-chips.html">
+        <div class="badge">A</div>
+        <div class="card-body">
+          <div class="card-title">常驻快捷胶囊</div>
+          <div class="card-desc">输入栏上方常驻情绪 / 症状 / 体重快捷入口</div>
+        </div>
+        <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none">
+          <path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+      <a class="card" href="record-tab-G-arc-fan.html">
+        <div class="badge">G</div>
+        <div class="card-body">
+          <div class="card-title">弧形扇形菜单</div>
+          <div class="card-desc">点击 FAB 展开弧形排列的快捷记录选项</div>
+        </div>
+        <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none">
+          <path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+      <a class="card" href="record-tab-H-morph-pill.html">
+        <div class="badge">H</div>
+        <div class="card-body">
+          <div class="card-title">变形胶囊</div>
+          <div class="card-desc">FAB 横向展开为胶囊条，内嵌三个快捷入口</div>
+        </div>
+        <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none">
+          <path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+      <a class="card" href="record-tab-I-card-fan.html">
+        <div class="badge">I</div>
+        <div class="card-body">
+          <div class="card-title">卡片扇</div>
+          <div class="card-desc">扇形展开卡片，点击后放大为完整记录面板</div>
+        </div>
+        <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none">
+          <path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </nav>
+
+    <p class="footer">美柚 · 记录 Tab 快捷记录交互探索</p>
+  </main>
+</body>
+</html>
